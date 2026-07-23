@@ -1,0 +1,25 @@
+{
+  "criteria": [
+    {
+      "field": "state",
+      "operator": "in",
+      "value": ["CO", "WY"],
+      "weight": 20,
+      "label": "example licensed-state match"
+    },
+    {
+      "field": "schedule",
+      "operator": "contains",
+      "value": "consecutive",
+      "weight": 15,
+      "label": "example block-schedule fit"
+    },
+    {
+      "field": "modeled_income",
+      "operator": "gte",
+      "value": 15000,
+      "weight": 25,
+      "label": "example modeled-income threshold"
+    }
+  ]
+}

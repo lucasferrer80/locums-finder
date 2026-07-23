@@ -1,0 +1,46 @@
+[
+  {
+    "source": "synthetic-demo-board",
+    "source_url": "https://example.invalid/opportunities/DEMO-001",
+    "source_posting_id": "DEMO-001",
+    "title": "General Surgery Locum Tenens — Synthetic Example",
+    "specialty": "General Surgery",
+    "city": "Example City",
+    "state": "CO",
+    "region": "Synthetic Mountain Region",
+    "coverage_type": "call coverage",
+    "start_date": "2035-06-01",
+    "end_date": "2035-06-08",
+    "schedule": "Seven consecutive 24-hour call days",
+    "call_details": "Synthetic 24-hour call example",
+    "callback_details": null,
+    "weekend_details": "One simulated weekend",
+    "quoted_compensation": "$2,500 per 24-hour call day (synthetic)",
+    "normalized_rate": {
+      "amount": 2500,
+      "currency": "USD",
+      "unit": "24-hour call day"
+    },
+    "modeled_income": 17500,
+    "model_assumptions": [
+      "7 call days",
+      "No callback pay modeled",
+      "All values are synthetic"
+    ],
+    "official_contact_route": null,
+    "evidence_excerpt": "Fictional record created only to exercise the local workflow.",
+    "facility_inference": "Example Regional Medical Center",
+    "facility_confidence": 60,
+    "facility_evidence": "Synthetic city and service-line clues; no real facility is represented.",
+    "facility_alternatives": [
+      "Example Community Hospital"
+    ],
+    "facility_missing_information": [
+      "Official facility identifier"
+    ],
+    "missing_information": [
+      "Callback rate",
+      "Travel terms"
+    ]
+  }
+]

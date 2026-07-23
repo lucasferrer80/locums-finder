@@ -1,0 +1,3 @@
+"""Local-first locums opportunity intelligence."""
+
+__version__ = "0.1.1"
